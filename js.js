@@ -1,11 +1,11 @@
 // Daftar produk dengan gambar
 const product = [
     { id: 1, name: 'BENG-BENG', price: 2000, img: 'bb.jpg' },
-    { id: 2, name: 'BONCABE', price: 1000, img: 'bon.jpg' },
+    { id: 2, name: 'BONCABE', price: 1000, img: 'boncabe.jpg' },
     { id: 3, name: 'CHOCOPIE', price: 2000, img: 'cc.jpg' },
     { id: 4, name: 'MAXICORN', price: 2000, img: 'max.jpg' },
     { id: 5, name: 'QTELA', price: 2000, img 'minuman.jpg' },
-    { id: 6, name: 'QTELA', price: 2000, img 'qt.jpg' },
+    { id: 6, name: 'QTELA', price: 2000, img 'qtela.jpg' },
 
 
 ];
